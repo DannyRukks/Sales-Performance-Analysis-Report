@@ -49,3 +49,19 @@ Tracks customer base dynamics and individual sales representative KPIs:
 - Segment Distribution: SMB ($615.0K) and Enterprise ($564.2K) represent the largest revenue segments.
 - Sales Team Attainment: 9 of 15 reps (60%) met or exceeded quota, led by Rep K (110.0%), Rep B (108.2%), and Rep O (106.0%).
 
+
+### 🛠️ Tools & Techniques Used
+
+- BI & Visualization: Power BI (Custom dark-mode UI theme, page navigation buttons, KPI cards with YoY conditional formatting, combo
+  charts, and conditional scorecard tables)
+- Data Modeling & Calculations: DAX (Time intelligence YoY variance, Target Achievement %, Profit Margin %, Dynamic Top-N filtering)
+- Data Preparation: Power Query (Data cleaning, schema modeling, and table relationships)
+
+### ⭐ Conclusion
+
+This project demonstrates the application of business intelligence and data visualization techniques to transform sales data into meaningful business insights.
+
+By consolidating financial performance, product analysis, regional sales, and channel performance into a single reporting solution, the dashboard enables stakeholders to gain a clearer understanding of business operations and identify opportunities for improved performance.
+
+The project highlights the role of Power BI in developing interactive reporting solutions that support effective business analysis and strategic decision-making.
+
