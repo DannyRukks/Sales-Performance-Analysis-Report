@@ -9,7 +9,10 @@ An interactive, multi-page Business Intelligence dashboard designed to track com
 
 🎯 Business Objectives
 
-• Executive Tracking: Monitor top-line revenue, net profit, profit margins, and order volume against prior-year benchmarks and monthly targets.
-• Product & Category Optimization: Identify top-performing SKUs and high-margin sub-categories to guide inventory and pricing strategies.
-• Regional & Channel Evaluation: Compare performance across sales channels (Direct, Online, Partner) and geographical territories against assigned quotas.
-• Customer & Sales Force Accountability: Analyze customer acquisition vs. retention trends and evaluate individual sales representative quota attainment.
+- Executive Tracking: Monitor top-line revenue, net profit, profit margins, and order volume against prior-year benchmarks and monthly
+  targets.
+- Product & Category Optimization: Identify top-performing SKUs and high-margin sub-categories to guide inventory and pricing strategies.
+- Regional & Channel Evaluation: Compare performance across sales channels (Direct, Online, Partner) and geographical territories against
+  assigned quotas.
+- Customer & Sales Force Accountability: Analyze customer acquisition vs. retention trends and evaluate individual sales representative
+  quota attainment.
